@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UNEB UACE 2026 Candidate Support Portal | Help Desk</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>UNEB UACE 2026 Candidate Support Portal</h1>
+      <p class="tagline">Reliable information and guidance for candidates and parents</p>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="timetable.html">Timetable</a></li>
+          <li><a class="active" href="helpdesk.html">Help Desk</a></li>
+          <li><a href="malpractice.html">Malpractice</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container narrow">
+    <h2>Candidate and Parent Help Desk</h2>
+    <p>Complete the form below if you have a question about the UACE examination. Fields marked with * are compulsory.</p>
+
+    <form id="enquiryForm">
+      <div class="form-group">
+        <label for="fullname">Full name *</label>
+        <input type="text" id="fullname" name="fullname" required>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email address *</label>
+        <input type="email" id="email" name="email" required>
+      </div>
+
+      <div class="form-group">
+        <label for="telephone">Telephone number *</label>
+        <input type="tel" id="telephone" name="telephone" required pattern="[0-9+ ()-]{9,18}" title="Enter a telephone number using 9 to 18 digits or telephone symbols.">
+      </div>
+
+      <div class="form-group">
+        <label for="indexnumber">UACE index number *</label>
+        <!-- Defined pattern: UACE/2026/ followed by exactly five digits, e.g. UACE/2026/12345. -->
+        <input type="text" id="indexnumber" name="indexnumber" required
+               pattern="UACE/2026/[0-9]{5}" title="Use the format UACE/2026/12345 (five digits at the end)."
+               placeholder="UACE/2026/12345">
+        <small>Format used by this prototype: UACE/2026/ followed by exactly five digits.</small>
+      </div>
+
+      <div class="form-group">
+        <label for="district">District *</label>
+        <select id="district" name="district" required>
+          <option value="">-- Select your district --</option>
+          <option>Kampala</option>
+          <option>Wakiso</option>
+          <option>Mukono</option>
+          <option>Jinja</option>
+          <option>Mbarara</option>
+          <option>Gulu</option>
+          <option>Mbale</option>
+        </select>
+      </div>
+
+      <fieldset>
+        <legend>Who is making the enquiry? *</legend>
+        <label class="choice"><input type="radio" name="person" value="Candidate" required> Candidate</label>
+        <label class="choice"><input type="radio" name="person" value="Parent"> Parent</label>
+        <label class="choice"><input type="radio" name="person" value="School"> School</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Topic of enquiry (select at least one) *</legend>
+        <label class="choice"><input type="checkbox" name="topic" value="Timetable"> Examination timetable</label>
+        <label class="choice"><input type="checkbox" name="topic" value="Permitted items"> Items allowed in the examination room</label>
+        <label class="choice"><input type="checkbox" name="topic" value="Malpractice"> Reporting examination malpractice</label>
+        <label class="choice"><input type="checkbox" name="topic" value="Centre"> Examination centre</label>
+        <label class="choice"><input type="checkbox" name="topic" value="Other"> Other</label>
+      </fieldset>
+
+      <div class="form-group">
+        <label for="message">Write your message *</label>
+        <textarea id="message" name="message" rows="6" required></textarea>
+      </div>
+
+      <button type="submit" class="submit-button">Submit Enquiry</button>
+      <p id="formMessage" class="form-message" role="status" aria-live="polite"></p>
+    </form>
+
+    <p class="external-link"><a class="button-link" href="https://uneb.ac.ug" target="_blank" rel="noopener noreferrer">UNEB SITE</a></p>
+    <p class="small-note">Prototype note: this demonstration validates the form in the browser. It does not send or store enquiries on a server.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>Portal contact:</strong> support@uneb-portal.example | +256 700 000 000</p>
+      <p><strong>Physical address:</strong> Sample Candidate Support Desk, Ntinda, Kampala, Uganda.</p>
+      <p>© 2026 UNEB UACE Candidate Support Portal. Educational prototype only.</p>
+      <p class="small-note">This is a student-designed prototype and is not an official UNEB website.</p>
+    </div>
+  </footer>
+</body>
+</html>
